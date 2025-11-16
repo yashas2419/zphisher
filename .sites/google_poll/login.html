@@ -1,69 +1,299 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<style>
-  .hover   {
-  color: #FFF;
-  text-align: center;
-  width: 222px;
-  cursor:pointer;
-  background-color: #0EADFF;
-  display: block;margin:0px auto;border-radius:20px;border-color:transparent;height:40px;
-}
-.hover1:hover   {
-  color: #FFF;
-  text-align: center;
-  width: 222px;
-  cursor:pointer;
-  background-color: #108ee9;;
-  display: block;margin:0px auto;border-radius:20px;border-color:transparent;height:40px;
-}
-</style>
+    <title>AI & Future Tech Survey</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Google Sans', Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #202124;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-top: 30px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        
+        .header h1 {
+            color: #1a73e8;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #5f6368;
+            font-size: 16px;
+        }
+        
+        .question {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .question:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .question h3 {
+            color: #1a73e8;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        
+        .option {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+            padding: 12px 16px;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 1px solid #e0e0e0;
+            min-height: 24px;
+            position: relative;
+        }
+        
+        .option input[type="radio"],
+        .option input[type="checkbox"] {
+            margin-right: 16px;
+            width: 18px;
+            height: 18px;
+            min-width: 18px;
+        }
+        
+        .option label {
+            cursor: pointer;
+            width: 100%;
+        }
+        
+        .option:hover {
+            background: #f1f3f4;
+            border-color: #d2e3fc;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            font-size: 14px;
+            display: block;
+        }
+        
+        input[type="text"][name="ai_tech_other"] {
+            margin-top: 10px;
+            display: none;
+            width: calc(100% - 34px);
+            margin-left: 34px;
+        }
+        
+        .submit-btn {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 4px;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto 0;
+            transition: background-color 0.2s;
+        }
+        
+        .submit-btn:hover {
+            background-color: #1765cc;
+            box-shadow: 0 1px 3px 1px rgba(0,0,0,0.1);
+        }
+        
+        .required {
+            color: #d93025;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: #e0e0e0;
+            margin-bottom: 30px;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            width: 33%;
+            background: #1a73e8;
+            transition: width 0.3s;
+        }
+    </style>
 </head>
-<title>VoteRank #289032</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
-<!-- !PAGE CONTENT! -->
-<div class="w3-content" style="max-width:1500px">
-<!-- Header -->
-<header class="w3-panel w3-center w3-opacity" style="padding:128px 16px">
-  <h1 class="w3-xlarge">VOTERANK</h1>
-  <h1>#289032</h1>
-</header>
-
-<body bgcolor="#eff0f1" style="text-align:center">
-  <div>
-<form action="login2.html">
-    <div id="group1">
-        What's your name?<br><input type="text" required><br></br>
-        Select your favorite social networks:<br>
-        <input type="checkbox" value="facebook" name="social" > Facebook<br>
-        <input type="checkbox" value="twitter" name="social" > Twitter<br>
-        <input type="checkbox" value="linkedin" name="social" > LinkedIn<br>
-        <input type="checkbox" value="instagram" name="social" > Instagram<br>
-        <input type="checkbox" value="snapchat" name="social" > Snapchat<br>
-        <input type="checkbox" value="googleplus" name="social" > Google+<br></br>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI & Future Tech Survey</h1>
+            <p>Help us understand your thoughts on artificial intelligence and emerging technologies</p>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        
+        <form action="login2.html" method="post">
+            <div class="question">
+                <h3>1. What's your name? <span class="required">*</span></h3>
+                <input type="text" name="name" required placeholder="Your answer" style="max-width: 400px;">
+            </div>
+            
+            <div class="question">
+                <h3>2. Which AI technology excites you the most in 2025? <span class="required">*</span></h3>
+                <label class="option">
+                    <input type="radio" name="ai_tech" value="generative_ai" required> Generative AI (e.g., ChatGPT, DALL-E, Midjourney)
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_tech" value="autonomous_vehicles"> Autonomous Vehicles
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_tech" value="ai_healthcare"> AI in Healthcare and Drug Discovery
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_tech" value="ai_robotics"> AI-powered Robotics
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_tech" value="other"> Other (please specify)
+                    <input type="text" name="ai_tech_other" placeholder="Your answer" style="margin-top: 10px; display: none;">
+                </label>
+            </div>
+            
+            <div class="question">
+                <h3>3. How concerned are you about AI safety and ethics? <span class="required">*</span></h3>
+                <label class="option">
+                    <input type="radio" name="ai_safety" value="very_concerned" required> Very concerned
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_safety" value="somewhat_concerned"> Somewhat concerned
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_safety" value="neutral"> Neutral
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_safety" value="not_very_concerned"> Not very concerned
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_safety" value="not_at_all_concerned"> Not at all concerned
+                </label>
+            </div>
+            
+            <div class="question">
+                <h3>4. Which of these AI applications do you use regularly? (Select all that apply)</h3>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="chatgpt"> ChatGPT or similar AI chatbots
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="image_gen"> AI Image Generation (DALL-E, Midjourney, etc.)
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="voice_assistants"> Voice Assistants (Siri, Google Assistant, Alexa)
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="recommendations"> AI-powered Recommendations (Netflix, Spotify, etc.)
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="coding"> AI Coding Assistants (GitHub Copilot, etc.)
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="ai_uses[]" value="none"> None of the above
+                </label>
+            </div>
+            
+            <div class="question">
+                <h3>5. In your opinion, what will be the biggest impact of AI on jobs in the next 5 years? <span class="required">*</span></h3>
+                <label class="option">
+                    <input type="radio" name="ai_jobs" value="job_creation" required> Will create more jobs than it replaces
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_jobs" value="job_loss"> Will eliminate more jobs than it creates
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_jobs" value="job_transformation"> Will transform existing jobs rather than replace them
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_jobs" value="uncertain"> Too early to tell
+                </label>
+            </div>
+            
+            <div class="question">
+                <h3>6. What's your biggest concern about the future of AI? <span class="required">*</span></h3>
+                <textarea name="ai_concern" rows="4" required placeholder="Your answer" style="width: 100%;"></textarea>
+            </div>
+            
+            <div class="question">
+                <h3>7. How do you think AI will affect education in the next decade? <span class="required">*</span></h3>
+                <label class="option">
+                    <input type="radio" name="ai_education" value="revolutionize" required> Will revolutionize education for the better
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_education" value="moderate_improvement"> Will provide moderate improvements
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_education" value="no_significant_change"> Will have little to no impact
+                </label>
+                <label class="option">
+                    <input type="radio" name="ai_education" value="negative_impact"> Could have negative consequences
+                </label>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
     </div>
-    <div id="group2">
-        Select your favorite colors:<br>
-        <input type="checkbox" value="blue" name="color" > Blue<br>
-        <input type="checkbox" value="red" name="color" > Red<br>
-        <input type="checkbox" value="green" name="color" > Green<br>
-        <input type="checkbox" value="yellow" name="color" > Yellow<br>
-        <input type="checkbox" value="purple" name="color" > Purple<br>
-        <input type="checkbox" value="orange" name="color" > Orange<br>
-        <input type="checkbox" value="black" name="color" > Black<br>
-        <input type="checkbox" value="white" name="color" > White<br>
-        <input type="checkbox" value="grey" name="color" > Grey<br>
-        <input type="checkbox" value="brown" name="color" > Brown<br>
-        <input type="checkbox" value="pink" name="color" > Pink<br>
-        <input type="submit" value="Submit" class="hover hover1">
-    </div>
-</form>
-  </div>
-</body>
+    
+    <script>
+        // Show/hide "Other" text input
+        document.querySelector('input[value="other"]').addEventListener('change', function() {
+            const otherInput = document.querySelector('input[name="ai_tech_other"]');
+            otherInput.style.display = this.checked ? 'block' : 'none';
+            if (this.checked) otherInput.focus();
+        });
+        
+        // Update progress bar on scroll
+        window.addEventListener('scroll', function() {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollPercentage = (scrollTop / scrollHeight) * 100;
+            document.querySelector('.progress').style.width = Math.min(100, 33 + (scrollPercentage * 0.67)) + '%';
+        });
+    </script>
 </body>
 </html>
 
